@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>HOT BEANS - WORK FOR US</title>
+    <link rel="stylesheet" href="hotbeans_style.css" />
+    <script src="WorkForUs.js"></script>
+
+</head>
+<body>
+    <div class="HeaderRow">
+        <div class="HeaderColumnLeft"></div>
+        <div class="HeaderColumnRight">
+            <h1 class="HeaderTitle">HOT BEANS WEB</h1>
+            <p class="HeaderText">Hot Beans Web Copyright (©) 2026</p>
+        </div>
+    </div>
+    <div class="topnav">
+        <a href="HotBeans.html">Home</a>
+        <a href="CompanyProfile.html">Company Profile</a>
+        <a href="employees.html">Employees</a>
+        <a href="CurrentVacancies.html">Current Vacancies</a>
+        <a href="WorkForUs.html">Work For Us</a>
+        <a href="UsefulLinks.html">Useful links</a>
+    </div>
+
+    <div class="row">
+        <div class="columnLeft"></div>
+        <div class="columnCentre">
+            <h1>Work For The Hot Beans Company</h1>
+            <h2>Please Complete The Following Online Application Form</h2>
+            <h2>All Fields Marked With A * Are Required</h2>
+            <form name="VacancyApplicationForm"
+                  action="ThankYou.html" method="get"
+                  onsubmit="return ValidateVacancyForm()">
+                <p><label for="fname">* First Name:</label>
+                    <input type="text" id="fname" name="fname" /><br />
+                    <span id="fnameError" class="Error"></span></p>
+                <p><label for="sname">* Last Name:</label>
+                    <input type="text" id="sname" name="sname" /><br />
+                    <span id="sNameError" class="Error"></span></p>
+
+                <p>* Are You A UK Resident?
+                <input type="radio" id="ukResidentYes" name="ukResident" value="Yes">
+                <label for="ukResidentYes">Yes</label>
+                <input type="radio" id="ukResidentNo" name="ukResident" value="No" />
+                <label for="UkResidentNo">No</label><br />
+                <span id="ukResidentError" class="Error"></span></p>
+
+                <p><label for="telNo">* Telephone contact details:</label>
+                <input type="tel" id="telNo" name="telNo" /><br />
+                <span id="telNoError" class="Error"></span></p>
+                <p><label for="JobType">* Select The Job:</label>
+                    <select name="JobType" id="JobType">
+                        <option value="">-- Choose A Job --</option>
+                        <option value="Junior Web Developer">Junior Web Developer</option>
+                        <option value="Senior Web Developer">Senior Web Developer</option>
+                        <option value="Web Analyst">Web Analyst</option>
+                        </select><br />
+                <span id="JobTypeError" class="Error"></span></p>
+
+                <p><label for="txtAnyOtherInfo">Other Info To Support Your Application</label><br />
+                <textarea id="txtAnyOtherInfo" name="txtAnyOtherInfo"
+                          rows="4" cols="50"></textarea></p>
+                <p><button type="submit">Apply Now</button></p>
+
+               
+            </form>
+        </div>
+        <div class="columnRight"></div>
+    </div>
+</body>
+</html>
